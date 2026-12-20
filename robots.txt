@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devupnow.github.io/sitemap.xml
